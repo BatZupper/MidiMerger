@@ -1,0 +1,12 @@
+[
+  {
+    "file": "MIDI/guitar.mid",
+    "program": 30,
+    "channel": 0
+  },
+  {
+    "file": "MIDI/drums.mid",
+    "program": 0,
+    "channel": 9
+  }
+]
